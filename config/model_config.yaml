@@ -1,0 +1,56 @@
+# Model hyperparameters and training configuration
+
+ensemble:
+  weights:
+    xgboost: 0.5
+    random_forest: 0.3
+    logistic_regression: 0.2
+
+xgboost:
+  n_estimators: 200
+  max_depth: 5
+  learning_rate: 0.1
+  subsample: 0.8
+  colsample_bytree: 0.8
+  min_child_weight: 3
+  eval_metric: logloss
+  use_label_encoder: false
+
+random_forest:
+  n_estimators: 150
+  max_depth: 8
+  min_samples_leaf: 5
+  max_features: sqrt
+  class_weight: balanced
+  random_state: 42
+
+logistic_regression:
+  C: 1.0
+  penalty: l2
+  solver: lbfgs
+  max_iter: 1000
+  class_weight: balanced
+
+training:
+  test_size: 0.15
+  val_size: 0.15
+  random_state: 42
+  cv_folds: 5
+  smote_sampling_strategy: 0.5
+
+scoring_tiers:
+  hot:
+    threshold: 0.70
+    action: "Priority call within 24 hours"
+  warm:
+    threshold: 0.40
+    action: "Nurture via WhatsApp + email sequence"
+  cold:
+    threshold: 0.0
+    action: "Add to long-term drip campaign"
+
+targets:
+  auc_roc: 0.82
+  precision_at_top_20: 0.60
+  recall_at_top_40: 0.75
+  brier_score: 0.15

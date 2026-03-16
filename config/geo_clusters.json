@@ -1,0 +1,67 @@
+{
+  "reference_point": {
+    "lat": 19.0760,
+    "lon": 72.8777,
+    "label": "Mumbai (Bunts Sangha)"
+  },
+  "clusters": {
+    "local": {
+      "max_distance_km": 20,
+      "score": 1.0
+    },
+    "regional": {
+      "max_distance_km": 200,
+      "score": 0.7
+    },
+    "state": {
+      "max_distance_km": 500,
+      "score": 0.4
+    },
+    "national": {
+      "max_distance_km": 99999,
+      "score": 0.2
+    }
+  },
+  "city_coordinates": {
+    "mumbai": {"lat": 19.0760, "lon": 72.8777},
+    "navi mumbai": {"lat": 19.0330, "lon": 73.0297},
+    "thane": {"lat": 19.2183, "lon": 72.9781},
+    "kalyan": {"lat": 19.2437, "lon": 73.1355},
+    "dombivli": {"lat": 19.2183, "lon": 73.0867},
+    "panvel": {"lat": 18.9894, "lon": 73.1175},
+    "vasai": {"lat": 19.3919, "lon": 72.8397},
+    "virar": {"lat": 19.4559, "lon": 72.8111},
+    "mira road": {"lat": 19.2812, "lon": 72.8685},
+    "borivali": {"lat": 19.2308, "lon": 72.8567},
+    "andheri": {"lat": 19.1136, "lon": 72.8697},
+    "dadar": {"lat": 19.0178, "lon": 72.8478},
+    "bandra": {"lat": 19.0596, "lon": 72.8295},
+    "kurla": {"lat": 19.0726, "lon": 72.8845},
+    "ghatkopar": {"lat": 19.0858, "lon": 72.9081},
+    "mulund": {"lat": 19.1726, "lon": 72.9565},
+    "pune": {"lat": 18.5204, "lon": 73.8567},
+    "nashik": {"lat": 19.9975, "lon": 73.7898},
+    "nagpur": {"lat": 21.1458, "lon": 79.0882},
+    "aurangabad": {"lat": 19.8762, "lon": 75.3433},
+    "kolhapur": {"lat": 16.7050, "lon": 74.2433},
+    "solapur": {"lat": 17.6599, "lon": 75.9064},
+    "ratnagiri": {"lat": 16.9902, "lon": 73.3120},
+    "satara": {"lat": 17.6805, "lon": 74.0183},
+    "sangli": {"lat": 16.8524, "lon": 74.5815},
+    "mangalore": {"lat": 12.9141, "lon": 74.8560},
+    "udupi": {"lat": 13.3409, "lon": 74.7421},
+    "hubli": {"lat": 15.3647, "lon": 75.1240},
+    "belgaum": {"lat": 15.8497, "lon": 74.4977},
+    "goa": {"lat": 15.2993, "lon": 74.1240},
+    "bangalore": {"lat": 12.9716, "lon": 77.5946},
+    "hyderabad": {"lat": 17.3850, "lon": 78.4867},
+    "delhi": {"lat": 28.7041, "lon": 77.1025},
+    "chennai": {"lat": 13.0827, "lon": 80.2707},
+    "kolkata": {"lat": 22.5726, "lon": 88.3639},
+    "ahmedabad": {"lat": 23.0225, "lon": 72.5714},
+    "jaipur": {"lat": 26.9124, "lon": 75.7873},
+    "lucknow": {"lat": 26.8467, "lon": 80.9462},
+    "surat": {"lat": 21.1702, "lon": 72.8311},
+    "vadodara": {"lat": 22.3072, "lon": 73.1812}
+  }
+}

@@ -1,0 +1,86 @@
+# Feature engineering configuration
+
+temporal_features:
+  - days_since_inquiry
+  - days_since_last_touch
+  - interaction_velocity
+
+channel_features:
+  source_quality_tiers:
+    tier_1:
+      referral: 0.95
+      walk_in: 0.90
+    tier_2:
+      google_ads: 0.70
+      website_form: 0.65
+      meta_ads: 0.55
+      whatsapp: 0.50
+    tier_3:
+      organic: 0.30
+
+geographic_features:
+  clusters:
+    local:
+      max_distance_km: 20
+      score: 1.0
+    regional:
+      max_distance_km: 200
+      score: 0.7
+    state:
+      max_distance_km: 500
+      score: 0.4
+    national:
+      max_distance_km: 99999
+      score: 0.2
+
+engagement_features:
+  weights:
+    brochure: 0.25
+    whatsapp: 0.20
+    parent: 0.35
+    multi_touch: 0.20
+  multi_touch_threshold: 3
+
+behavioral_features:
+  time_buckets:
+    morning:
+      start: 6
+      end: 12
+    afternoon:
+      start: 12
+      end: 17
+    evening:
+      start: 17
+      end: 23
+
+course_demand:
+  high_demand:
+    - BMS
+    - BAF
+    - BBI
+    - BSc IT
+    - BCA
+  medium_demand:
+    - BCom
+    - BA
+    - BMM
+  low_demand:
+    - BSc
+    - MA
+    - MCom
+
+institution_mapping:
+  RPH:
+    - BMS
+    - BAF
+    - BBI
+    - BCom
+  UKS:
+    - BSc IT
+    - BCA
+    - BSc
+  ALC:
+    - BA
+    - BMM
+    - MA
+    - MCom
