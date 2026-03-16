@@ -2,6 +2,12 @@
 
 Production-grade predictive lead scoring system for education marketing (admissions conversion for Bunts Sangha Mumbai colleges: RPH, UKS, ALC).
 
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/abhaytai/AI-Lead-Scoring-Data-Enrichment-Pipeline)
+
+One-click deploy with free PostgreSQL database included. The app auto-generates seed data and trains the ML model on first startup.
+
 ## Architecture
 
 ```

@@ -1,0 +1,47 @@
+services:
+  - type: web
+    name: ai-lead-scoring
+    runtime: docker
+    repo: https://github.com/abhaytai/AI-Lead-Scoring-Data-Enrichment-Pipeline.git
+    plan: free
+    branch: main
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: leadscoring-db
+          property: connectionString
+      - key: API_KEY
+        generateValue: true
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: 8000
+      - key: MODEL_VERSION
+        value: "1.0.0"
+      - key: MODEL_DIR
+        value: models
+      - key: ENSEMBLE_WEIGHTS
+        value: "0.5,0.3,0.2"
+      - key: SCORE_THRESHOLD_HOT
+        value: "0.70"
+      - key: SCORE_THRESHOLD_WARM
+        value: "0.40"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        value: ""
+      - key: GOOGLE_SHEET_ID
+        value: ""
+      - key: RAW_CONTACTS_TAB
+        value: "Raw Contacts"
+      - key: SCORES_OUTPUT_TAB
+        value: "Lead Scores"
+
+databases:
+  - name: leadscoring-db
+    plan: free
+    databaseName: leadscoring
+    user: leadscoring
